@@ -7593,16 +7593,6 @@
     "otaHeaderString": "Telink OTA Sample Usage"
   },
   {
-    "fileName": "Smart_Soil_Moisture_Sensor_Gen2_v1.00.21.ota",
-    "fileVersion": 21,
-    "fileSize": 264830,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/Smart_Soil_Moisture_Sensor_Gen2_v1.00.21.ota",
-    "imageType": 54207,
-    "manufacturerCode": 5127,
-    "sha512": "8f9d157f200bc30e5bb541c350c4907bc633e1c731764c8de3afc20d9bfcb0b69abb3c4c699572c39d3569811b33ffb77729c531ecbde4e867196a83dd4d20b2",
-    "otaHeaderString": "temp_humi_sensor"
-  },
-  {
     "fileName": "HS1SA-E-PLUS-120BA080-20260311-Release.ota",
     "fileVersion": 34,
     "fileSize": 214938,
@@ -10316,20 +10306,6 @@
     "releaseNotes": "1. Optimized power consumption to extend battery life.\n2. Addressed known issues to improve device stability."
   },
   {
-    "fileName": "1141-022c-01403001-ZG303Z.zigbee",
-    "fileVersion": 20983809,
-    "fileSize": 132802,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/pvvx/1141-022c-01403001-ZG303Z.zigbee",
-    "imageType": 556,
-    "manufacturerCode": 4417,
-    "sha512": "562c5d1a131ee193362094140dd362b762b9062125cd119b4838f224802eef6bc841a5dc76deb883ea2e03881d956387c5c66bac6957fb09f1b8596ec9e376d1",
-    "otaHeaderString": "Sonoff:ZG-303Z-z",
-    "manufacturerName": [
-      "Sonoff"
-    ],
-    "modelId": "ZG-303Z-z"
-  },
-  {
     "fileName": "SAR70ZA_00000054_20260702.ota",
     "fileVersion": 84,
     "fileSize": 455106,
@@ -11303,18 +11279,6 @@
     "releaseNotes": "V5.00: power-factor based relay OFF timing for inductive loads"
   },
   {
-    "fileName": "20261125225057_lumi.sensor_ht.agl001_0.0.0_1643_encrypt.ota",
-    "fileVersion": 4139,
-    "fileSize": 642218,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Lumi/20261125225057_lumi.sensor_ht.agl001_0.0.0_1643_encrypt.ota",
-    "imageType": 9744,
-    "manufacturerCode": 4447,
-    "sha512": "beddb4fdc3fad604078489692ac0da34f41c016377eb561ecc07323c30d351a9ebf3232f8caa02852cd629142ee379c74c6fb0c646bd14c1e1801ab710b8afa5",
-    "otaHeaderString": "Aqara OTA Image",
-    "modelId": "lumi.sensor_ht.agl001",
-    "releaseNotes": "Add new Thermostat Mode attributes, fix floating point setpoint, define supported hvac_modes & fan_modes"
-  },
-  {
     "fileName": "mini-zbdim_v1.0.7.ota",
     "fileVersion": 4103,
     "fileSize": 252504,
@@ -12094,26 +12058,6 @@
     "releaseNotes": "\"Fix tech bug.\" -> Should prevent the relay from randomly switching on and off by itself"
   },
   {
-    "fileName": "bl702_Dual_plug_1.00.60.ota",
-    "fileVersion": 60,
-    "fileSize": 290458,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/bl702_Dual_plug_1.00.60.ota",
-    "imageType": 54197,
-    "manufacturerCode": 5127,
-    "sha512": "d30c2f72e9788fe798ccd035c5c942d68d1e1399f2bbd51d2faad995e7a3384289db80132540fa7d1d090632e1512698f09c102b56bb1e7c0efd9fd1c3f9d2c7",
-    "otaHeaderString": "thirdreality"
-  },
-  {
-    "fileName": "bl702_Wall_plug_1.00.60.ota",
-    "fileVersion": 60,
-    "fileSize": 290382,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/bl702_Wall_plug_1.00.60.ota",
-    "imageType": 54198,
-    "manufacturerCode": 5127,
-    "sha512": "3d0e62a52e48e6dd6eabe2399fb2b16df99244051e033d94dc04aefb6536ef3b2c856e811e148ca85dc96562059b3c17ad6f96f3ac0d2d4517126e032c2b2e83",
-    "otaHeaderString": "thirdreality"
-  },
-  {
     "fileName": "100B-0123-01001202-PixelLumXL-EFR32MG21.zigbee",
     "fileVersion": 16781826,
     "fileSize": 437320,
@@ -12171,21 +12115,6 @@
     "otaHeaderString": "thirdreality"
   },
   {
-    "fileName": "freezbee-v0.1.9.ota",
-    "fileVersion": 265,
-    "fileSize": 250154,
-    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Netica/freezbee-v0.1.9.ota",
-    "imageType": 0,
-    "manufacturerCode": 65535,
-    "sha512": "28db121e906f7603ecf5329c9052684d8bd8d27442b036ca209225376cb7b4cbaa5f7c9611224992a9a9721db30a818eefa9ffc6de338cb77b1a274c8407c1da",
-    "otaHeaderString": "FRZ1",
-    "manufacturerName": [
-      "Netica"
-    ],
-    "modelId": "FRZ1",
-    "releaseNotes": "FreezBee v0.1.9 : compatibilité avec les pompes à chaleur Frisquet Visio, meilleure gestion de la communication avec la chaudière sur réseau encombré, mises à jour 4× plus rapides"
-  },
-  {
     "fileName": "T_H_Sensor_Gen2_OTA_17_1.00.17.ota",
     "fileVersion": 17,
     "fileSize": 276070,
@@ -12204,5 +12133,84 @@
     "manufacturerCode": 5839,
     "sha512": "180dceee293137e4f60c5fbc0a68898c5bf8cf39de87076095ef6939f0d0212ff473aa6a22d790ca876efbfef0de281c8351711b0edca6ba05c73398bd62e085",
     "otaHeaderString": "Telink OTA Sample Usage"
+  },
+  {
+    "fileName": "bl702_Wall_plug_1.00.62.ota",
+    "fileVersion": 62,
+    "fileSize": 291174,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/bl702_Wall_plug_1.00.62.ota",
+    "imageType": 54198,
+    "manufacturerCode": 5127,
+    "sha512": "44a8b73ec0302a084c97666eda8c36f674235693528edf71204d760d4f15a1f9961eb26bfbcb7dee4e8a04275d4ca6a76342f294c35fcc4a73618c4674917138",
+    "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "bl702_Dual_plug_1.00.62.ota",
+    "fileVersion": 62,
+    "fileSize": 291142,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/bl702_Dual_plug_1.00.62.ota",
+    "imageType": 54197,
+    "manufacturerCode": 5127,
+    "sha512": "fc185bd7c35e8cd3307f55b6b469bf4e6471b5c3bb191d7bdf09c0e849bb195007a8a347b43e1ed4df39749f7719b8558ee9afaa4a8bd47c7bc5fb8c1c3d0c3a",
+    "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "mini-zbrbs_v1.2.2.ota",
+    "fileVersion": 4610,
+    "fileSize": 314694,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Sonoff/mini-zbrbs_v1.2.2.ota",
+    "imageType": 8209,
+    "manufacturerCode": 4742,
+    "sha512": "215a5755215ed4af5db6c9490fe518ba0b18f5be26d1eb14fbbeb26189a4f2e43e018d0f7f4493e015c9315a798470b9c2aeda85159b4e449045843232a39d84",
+    "otaHeaderString": "ota-file-test",
+    "modelId": "MINI-ZBRBS",
+    "releaseNotes": "Improvements:\n1. Fixed an external switch issue introduced in firmware version V1.2.1."
+  },
+  {
+    "fileName": "freezbee-v0.1.10.ota",
+    "fileVersion": 266,
+    "fileSize": 250302,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Netica/freezbee-v0.1.10.ota",
+    "imageType": 0,
+    "manufacturerCode": 65535,
+    "sha512": "fff51b34e931b03db8be1855784b07860073a483dd27a922ba7e3687e4b302bc8f473ae13d2fa4b1fb095a41ef92bcc7138d5583ed9cd230d40baabf5e1a7eee",
+    "otaHeaderString": "FRZ1",
+    "manufacturerName": [
+      "Netica"
+    ],
+    "modelId": "FRZ1",
+    "releaseNotes": "FreezBee v0.1.10 : correction d’un bug pouvant bloquer la communication avec la chaudière jusqu’au redémarrage"
+  },
+  {
+    "fileName": "Soil_Sensor_Gen2_OTA_28_1.00.28.ota",
+    "fileVersion": 28,
+    "fileSize": 277046,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/Soil_Sensor_Gen2_OTA_28_1.00.28.ota",
+    "imageType": 54207,
+    "manufacturerCode": 5127,
+    "sha512": "d07a73f0e533ba9aad78b875cc03917944ca1d60dec6e7cd5cbff05c2fa40034f23407a2064b313bbd138c88a1ac09d08a5f86d436fdca8694adf876f9293886",
+    "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "bl702_Wall_plug_gen2_1.00.62.ota",
+    "fileVersion": 62,
+    "fileSize": 291126,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/ThirdReality/bl702_Wall_plug_gen2_1.00.62.ota",
+    "imageType": 54288,
+    "manufacturerCode": 5127,
+    "sha512": "31bc79e52c4d30c83e2694bf8897c9c8e7d7b07b8bda2382bf54bbc606c319273d57b201cf2204889616314c195d54791086483fa21a6087c3e470795300d674",
+    "otaHeaderString": "thirdreality"
+  },
+  {
+    "fileName": "20261221222232_lumi.sensor_ht.agl001_0.0.0_1645_encrypt.ota",
+    "fileVersion": 4141,
+    "fileSize": 647274,
+    "url": "https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Lumi/20261221222232_lumi.sensor_ht.agl001_0.0.0_1645_encrypt.ota",
+    "imageType": 9744,
+    "manufacturerCode": 4447,
+    "sha512": "306a1ef2c3bf49ec46b39276f935d71408c0136eb4e8e3453d9fbcc10e2667b4ebfef8a81a09e65e072ee8da41087d7ad159c1dd4dc0c103a4ed417abd35aab9",
+    "otaHeaderString": "Aqara OTA Image",
+    "modelId": "lumi.sensor_ht.agl001",
+    "releaseNotes": "Fix 0xFCC0 reporting stopping after the daily TC link key request on non-Aqara coordinators; a mode change from the coordinator applies the stored setpoint of that mode"
   }
 ]
